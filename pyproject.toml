@@ -1,0 +1,16 @@
+[project]
+name = "weather-app"
+version = "0.1.0"
+description = "Browser weather app in Python"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "httpx",
+  "jinja2",
+  "python-multipart", # obsługa formularzy
+]
+
+[tool.uvicorn]
+reload = true
+app = "app.main:app"
